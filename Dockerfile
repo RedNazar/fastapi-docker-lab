@@ -1,4 +1,11 @@
 FROM python:3.12-slim
+FROM python:3.12-slim
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libzstd1 \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /code
 WORKDIR /code
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
