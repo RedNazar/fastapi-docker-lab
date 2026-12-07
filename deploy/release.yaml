@@ -10,7 +10,7 @@ container:
   port: 8000
 
 health:
-  path: /common/healthcheck
+  path: /healthcheck
 
 strategy:
   type: canary
