@@ -2,7 +2,8 @@ FROM python:3.12-slim
 FROM python:3.12-slim
 
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends libzstd1 \
+    && apt-get install -y --no-install-recommends \
+        libzstd1 libssl3t64 openssl openssl-provider-legacy \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /code
