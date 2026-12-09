@@ -4,7 +4,7 @@ environment: production
 image:
   registry: ghcr.io
   repository: rednazar/fastapi-docker-lab
-  tag: sha-7619846d382885c7812d5aa9f39b32fad818c112
+  tag: sha-9c27fabb290f66546e68c7a8e099585597c96da1
 
 container:
   port: 8000
